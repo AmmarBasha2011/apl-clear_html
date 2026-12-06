@@ -1,0 +1,20 @@
+{
+  "name": "clear_html",
+  "package": "clear-html",
+  "version": "1.0.0",
+  "title": "مكتبة clear_html — مكتبة clear_html للغة APL للغة APL",
+  "description": "مكتبة clear_html للغة APL. كلمات عربية للغة APL تلف حزمة clear_html.",
+  "entry": "clear_html_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "clear-html"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clear_html"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clear_html"
+}
